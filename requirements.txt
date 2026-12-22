@@ -3,3 +3,4 @@ svgwrite
 cairosvg
 ezdxf
 Pillow
+openpyxl

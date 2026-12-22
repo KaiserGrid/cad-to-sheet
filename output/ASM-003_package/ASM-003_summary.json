@@ -1,0 +1,16 @@
+{
+  "assembly_id": "ASM-003",
+  "assembly_title": "ACTUATOR CLEVIS ASSEMBLY",
+  "standard": "ASME",
+  "total_solids": 4,
+  "unique_parts": 4,
+  "custom_parts": 3,
+  "cots_parts": 1,
+  "total_sheets": 4,
+  "mating_fits_detected": 3,
+  "decisions_logged": 20,
+  "pdf_path": "output/ASM-003_package/ASM-003_COMPLETE_DRAWING_PACKAGE.pdf",
+  "excel_path": "output/ASM-003_package/ASM-003_ENGINEERING_REPORT.xlsx",
+  "output_dir": "output/ASM-003_package",
+  "qa_status": "PASS"
+}

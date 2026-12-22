@@ -1,0 +1,53 @@
+[
+  {
+    "assembly_id": "ASM-001",
+    "assembly_title": "PILLOW BLOCK ASSEMBLY",
+    "standard": "ASME",
+    "total_solids": 6,
+    "unique_parts": 5,
+    "custom_parts": 4,
+    "cots_parts": 1,
+    "total_sheets": 5,
+    "mating_fits_detected": 5,
+    "decisions_logged": 27,
+    "pdf_path": "/home/antigravity/auto_drafting/output/ASM-001_package/ASM-001_COMPLETE_DRAWING_PACKAGE.pdf",
+    "excel_path": "/home/antigravity/auto_drafting/output/ASM-001_package/ASM-001_ENGINEERING_REPORT.xlsx",
+    "output_dir": "/home/antigravity/auto_drafting/output/ASM-001_package",
+    "qa_status": "PASS",
+    "summary_json": "/home/antigravity/auto_drafting/output/ASM-001_package/ASM-001_summary.json"
+  },
+  {
+    "assembly_id": "ASM-002",
+    "assembly_title": "RIGID SHAFT COUPLING",
+    "standard": "ASME",
+    "total_solids": 7,
+    "unique_parts": 4,
+    "custom_parts": 3,
+    "cots_parts": 1,
+    "total_sheets": 4,
+    "mating_fits_detected": 2,
+    "decisions_logged": 19,
+    "pdf_path": "/home/antigravity/auto_drafting/output/ASM-002_package/ASM-002_COMPLETE_DRAWING_PACKAGE.pdf",
+    "excel_path": "/home/antigravity/auto_drafting/output/ASM-002_package/ASM-002_ENGINEERING_REPORT.xlsx",
+    "output_dir": "/home/antigravity/auto_drafting/output/ASM-002_package",
+    "qa_status": "PASS",
+    "summary_json": "/home/antigravity/auto_drafting/output/ASM-002_package/ASM-002_summary.json"
+  },
+  {
+    "assembly_id": "ASM-003",
+    "assembly_title": "CLEVIS BRACKET",
+    "standard": "ASME",
+    "total_solids": 4,
+    "unique_parts": 4,
+    "custom_parts": 3,
+    "cots_parts": 1,
+    "total_sheets": 4,
+    "mating_fits_detected": 3,
+    "decisions_logged": 20,
+    "pdf_path": "/home/antigravity/auto_drafting/output/ASM-003_package/ASM-003_COMPLETE_DRAWING_PACKAGE.pdf",
+    "excel_path": "/home/antigravity/auto_drafting/output/ASM-003_package/ASM-003_ENGINEERING_REPORT.xlsx",
+    "output_dir": "/home/antigravity/auto_drafting/output/ASM-003_package",
+    "qa_status": "PASS",
+    "summary_json": "/home/antigravity/auto_drafting/output/ASM-003_package/ASM-003_summary.json"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "assembly_id": "ASM-002",
+  "assembly_title": "RIGID SHAFT COUPLING",
+  "standard": "ASME",
+  "total_solids": 7,
+  "unique_parts": 4,
+  "custom_parts": 3,
+  "cots_parts": 1,
+  "total_sheets": 4,
+  "mating_fits_detected": 2,
+  "decisions_logged": 19,
+  "pdf_path": "output/ASM-002_package/ASM-002_COMPLETE_DRAWING_PACKAGE.pdf",
+  "excel_path": "output/ASM-002_package/ASM-002_ENGINEERING_REPORT.xlsx",
+  "output_dir": "output/ASM-002_package",
+  "qa_status": "PASS"
+}
