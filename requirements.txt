@@ -1,0 +1,5 @@
+cadquery-ocp
+svgwrite
+cairosvg
+ezdxf
+Pillow
